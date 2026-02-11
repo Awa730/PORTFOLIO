@@ -1,0 +1,682 @@
+<!DOCTYPE html> <html lang="fr"> 
+  <head> <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Portfolio - Awa Fall</title> <script src="https://cdn.tailwindcss.com"></script> 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"> 
+  <style> 
+  body { font-family: 'Poppins', sans-serif; } </style>
+  </head> 
+
+<body class="bg-white text-gray-900 overflow-x-hidden">
+  <button id="menu-btn" class="md:hidden fixed top-5 left-5 z-50">
+  <div class="space-y-1">
+    <span class="block w-8 h-1 bg-indigo-700"></span>
+    <span class="block w-8 h-1 bg-indigo-700"></span>
+    <span class="block w-8 h-1 bg-indigo-700"></span>
+  </div>
+</button>
+
+<!-- Navigation -->
+<section id="home" class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-br from-pink-600 via-indigo-700 to-blue-900 text-white px-6 pt-32"> 
+<button onclick="document.getElementById('sidebar').classList.toggle('-translate-x-full')"  
+class="fixed top-4 left-4 z-50 px-4 py-2 bg-pink-600 text-white rounded-lg hover:bg-pink-700 transition">
+  ☰ Menu
+</button>
+
+<!-- Sidebar -->
+<aside id="sidebar" 
+class="fixed top-0 left-0 h-full w-64 bg-white shadow-2xl transform -translate-x-full transition-transform duration-300 z-40 p-8">
+  
+  <!-- Photo + Nom -->
+  <div class="flex flex-col items-center mb-10">
+    <img src="Photo/WhatsApp Image 2025-09-29 à 20.05.09_7fa0aba0.jpg"
+         class="w-[100px] h-[100px] border-[5px] border-white rounded-full object-cover bg-[azure] mb-4"
+         alt="Photo de profil">
+    <h1 class="text-2xl font-bold bg-gradient-to-r from-pink-600 to-blue-600 bg-clip-text text-transparent">
+      Awa Fall
+    </h1>
+  </div>
+ <!-- Navigation -->
+  <nav class="flex flex-col space-y-6 text-lg font-semibold text-indigo-700">
+  <a href="#about" class="hover:text-pink-400 transition">A Propos</a>
+  <a href="#formation" class="hover:text-pink-400 transition">Formations</a>
+  <a href="#experiences" class="hover:text-pink-400 transition">Expériences</a>
+  <a href="#skills" class="hover:text-pink-400 transition">Compétences</a>
+  <a href="#projects" class="hover:text-pink-400 transition">Projets</a>
+  <a href="#contact" class="text-indigo-700 font-bold hover:text-indigo-300 transition">Contact</a>
+</nav>
+<div class="flex justify-center space-x-6 mt-10">
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/awa-fall" target="_blank" aria-label="LinkedIn" 
+     class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-600 hover:bg-blue-500 transition">
+    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1 4.98 2.1 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-.9 1.7-2.2 3.6-2.2 3.9 0 4.6 2.6 4.6 6V24h-4v-7.9c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.1V24h-4V8z"/>
+    </svg>
+  </a>
+  <!-- GitHub -->
+  <a href="https://github.com/awa-fall" target="_blank" aria-label="GitHub" 
+     class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-gray-700 transition">
+    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+      <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.24-3.25-.12-.3-.54-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.85 1.24 1.93 1.24 3.25 0 4.63-2.8 5.66-5.48 5.96.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12Z"/>
+    </svg>
+  </a>
+</div>
+  <!-- Copyright -->
+  <p class="text-sm text-gray-300 mt-6">&copy; 2026 Awa Fall - Tous droits réservés</p>
+</aside>
+
+
+  <!-- Hero Section -->
+<section class="min-h-screen flex flex-col md:flex-row justify-center items-center text-center md:text-left">
+
+  <!-- Éléments de fond animés -->
+  <div class="absolute inset-0 overflow-hidden">
+    <div class="absolute top-20 left-10 w-72 h-72 bg-pink-300/40 rounded-full blur-3xl animate-pulse"></div>
+    <div class="absolute bottom-20 right-10 w-72 h-72 bg-indigo-300/40 rounded-full blur-3xl animate-pulse delay-700"></div>
+    <div class="absolute top-1/3 right-1/4 w-96 h-96 bg-purple-300/25 rounded-full blur-3xl animate-pulse delay-1000"></div>
+  </div>
+  
+  <!-- Contenu texte -->
+  <div class="md:w-1/2 text-center md:text-left md:pr-10 relative z-10">
+    <!-- Titre principal -->
+    <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight animate-fadeInUp">
+      <span class="bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-600 bg-clip-text text-transparent drop-shadow-lg">
+        Ingénieur en Réseaux Informatiques</span>
+      <span class="text-4xl md:text-5xl">💻</span></h1>
+    
+    <!-- Sous-titre descriptif -->
+    <p class="text-lg md:text-xl bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 bg-clip-text text-white leading-relaxed mb-8 font-light animate-fadeInUp animation-delay-200">
+      Je transforme vos idées en solutions réseau robustes, sécurisées et adaptées aux architectures complexes.
+    </p>
+    
+    <!-- Boutons d'action -->
+    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 justify-center md:justify-start animate-fadeInUp animation-delay-400">
+      <a href="#projects" 
+         class="group px-8 py-4 bg-gradient-to-r from-pink-500 to-pink-600 text-white font-semibold rounded-xl shadow-xl hover:shadow-3xl hover:shadow-pink-500/50 hover:scale-105 transform transition duration-300 ease-out relative overflow-hidden">
+        <span class="relative z-10 flex items-center justify-center space-x-2">
+          <span>🚀 Voir mes projets</span>
+        </span>
+        <div class="absolute inset-0 bg-gradient-to-r from-pink-600 to-rose-600 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </a>
+      
+      <a href="#contact" 
+         class="group px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold rounded-xl shadow-xl hover:shadow-3xl hover:shadow-indigo-500/50 hover:scale-105 transform transition duration-300 ease-out relative overflow-hidden">
+        <span class="relative z-10 flex items-center justify-center space-x-2">
+          <span>📩 Me contacter</span>
+        </span>
+        <div class="absolute inset-0 bg-gradient-to-r from-indigo-700 to-purple-700 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </a>
+    </div>
+  </div>
+
+  <!-- Image avec décoration brillante -->
+  <div class="md:w-1/2 flex justify-center mt-10 md:mt-0 relative z-10 animate-fadeInRight">
+    <!-- Conteneur avec effets -->
+    <div class="relative">
+      <!-- Glow effect -->
+      <div class="absolute inset-0 bg-gradient-to-r from-pink-400/50 to-indigo-400/50 rounded-2xl blur-3xl -z-10 animate-pulse"></div>
+      <div class="absolute inset-0 -m-2 bg-gradient-to-r from-pink-300/40 via-purple-300/40 to-indigo-300/40 rounded-2xl blur-2xl -z-10 animate-pulse delay-300"></div>
+      <!-- Décoration circulaire extérieure avec gradient brillant -->
+      <div class="absolute inset-0 -m-8 border-3 border-transparent bg-gradient-to-r from-pink-400/60 to-indigo-400/60 rounded-3xl animate-spin-slow p-0.5" style="animation: spin 20s linear infinite;">
+      <div class="w-full h-full rounded-3xl bg-white/10"></div>
+      </div>
+      <div class="absolute inset-0 -m-12 border-2 border-transparent bg-gradient-to-r from-purple-400/40 to-pink-400/40 rounded-3xl animate-spin-slow" style="animation: spin 30s linear infinite reverse;"></div>
+      
+      <!-- Image avec ring brillant -->
+      <img src="Photo/WhatsApp Image 2026-02-07 at 19.16.47.jpeg" 
+          alt="Photo de Awa Fall" 
+          class="relative w-72 md:w-80 h-auto rounded-2xl shadow-2xl hover:shadow-3xl transition duration-500 ease-in-out object-cover ring-4 ring-pink-300/70 hover:ring-indigo-400/70 hover:scale-105" style="filter: drop-shadow(0 0 30px rgba(236, 72, 153, 0.4));">
+      
+      <!-- Décoration de coins brillants -->
+      <div class="absolute -top-3 -left-3 w-8 h-8 border-t-3 border-l-3 border-pink-500 rounded-tl-lg shadow-lg shadow-pink-400/60" style="filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.6));"></div>
+      <div class="absolute -top-3 -right-3 w-8 h-8 border-t-3 border-r-3 border-indigo-500 rounded-tr-lg shadow-lg shadow-indigo-400/60" style="filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.6));"></div>
+      <div class="absolute -bottom-3 -left-3 w-8 h-8 border-b-3 border-l-3 border-purple-500 rounded-bl-lg shadow-lg shadow-purple-400/60" style="filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.6));"></div>
+      <div class="absolute -bottom-3 -right-3 w-8 h-8 border-b-3 border-r-3 border-pink-500 rounded-br-lg shadow-lg shadow-pink-400/60" style="filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.6));"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Styles CSS personnalisés  -->
+<style>
+  @keyframes fadeInUp {  /* @keyframes: sert à définir une animation étape par étape*/
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInRight {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* fade : l’élément devient visible progressivement (opacity passe de 0 → 1)/ In : il apparaît/ Up : il monte légèrement depuis
+ le bas (translateY de +30px → 0).
+ fade : l’élément devient visible progressivement/ In : il apparaît / Right : il arrive depuis la droite
+ spin : C’est une animation CSS qui fait tourner un élément sur lui-même. */
+  .animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-fadeInRight {
+    animation: fadeInRight 0.8s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .delay-700 {
+    animation-delay: 0.7s;
+  }
+
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+
+  .delay-300 {
+    animation-delay: 0.3s;
+  }
+
+  .animate-spin-slow {
+    animation: spin 20s linear infinite;
+  }
+</style>
+
+
+  <!-- À Propos -->
+<section id="about" class="max-w-6xl mx-auto py-20 px-8">
+  <h2 class="text-5xl font-bold text-center mb-16 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-white">
+    À Propos de Moi
+  </h2>
+
+  <!-- Conteneur principal -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+    <!-- Carte gauche : Image + Description courte -->
+    <div class="rounded-2xl p-8 backdrop-blur-sm">
+      <img src="Photo/téléchargement.jfif" alt="Moi en train de coder" 
+           class="w-full h-80 rounded-xl shadow-xl hover:scale-105 transition-transform duration-500 object-cover mb-6">
+      <p class="text-gray-300">Ingénieur en Réseaux Informatiques avec passion pour les solutions innovantes</p>
+    </div>
+
+    <!-- Carte droite : Texte complet -->
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-3xl font-bold text-white mb-4">Mon Profil</h3>
+        <p class="text-lg text-gray-300 leading-relaxed">
+          Je suis <span class="font-bold text-pink-400">Ingénieur en Réseaux Informatiques</span>, 
+          passionnée par la conception et la mise en place de solutions réseau robustes et sécurisées.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xl font-bold text-white mb-3">Expertise</h4>
+        <ul class="space-y-2 text-gray-300">
+          <li class="flex items-center space-x-2">
+            <span class="text-pink-500">✓</span>
+            <span>Protocoles : TCP/IP, DNS, DHCP, BGP, OSPF</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="text-indigo-500">✓</span>
+            <span>Architectures : LAN, WAN, VPN, MPLS</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <span class="text-blue-500">✓</span>
+            <span>Équipements : Cisco, Juniper, Fortinet</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trois images en bas avec labels -->
+  <div class="rounded-2xl p-8 backdrop-blur-sm">
+    <h3 class="text-2xl font-bold text-white mb-8 text-center">Domaines de Spécialité</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="text-center">
+        <img src="Photo/images (2).jfif" alt="Infrastructure" 
+             class="w-40 h-40 rounded-xl shadow-lg object-cover hover:scale-110 transition-transform duration-300 mx-auto mb-4">
+        <h4 class="text-lg font-bold text-white">Infrastructure</h4>
+        <p class="text-sm text-gray-400">Design et configuration</p>
+      </div>
+      <div class="text-center">
+        <img src="Photo/téléchargement 2.jfif" alt="Sécurité" 
+             class="w-40 h-40 rounded-xl shadow-lg object-cover hover:scale-110 transition-transform duration-300 mx-auto mb-4">
+        <h4 class="text-lg font-bold text-white">Sécurité</h4>
+        <p class="text-sm text-gray-400">Protection & audit</p>
+      </div>
+      <div class="text-center">
+        <img src="Photo/i9.png" alt="Solutions" 
+             class="w-40 h-40 rounded-xl shadow-lg object-cover hover:scale-110 transition-transform duration-300 mx-auto mb-4">
+        <h4 class="text-lg font-bold text-white">Solutions</h4>
+        <p class="text-sm text-gray-400">Optimisation réseaux</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Formations -->
+<section id="formation" class="max-w-6xl mx-auto py-20 px-8">
+  <h3 class="text-3xl font-bold mb-12 text-center bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-white">
+    Mes Formations
+  </h3>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+
+    <!-- Formation 1 -->
+    <div class="p-6 rounded-xl shadow-lg bg-pink-100 hover:scale-105 transition-transform duration-500 min-h-[220px]
+">
+      <h4 class="text-xl font-bold text-pink-600 mb-4">Licence</h4>
+      <ul class="space-y-2 text-gray-700 text-sm">
+        <li>✔ Réseaux informatiques</li>
+        <li>✔ Protocoles TCP/IP</li>
+        <li>✔ LAN / WAN / VPN</li>
+      </ul>
+    </div>
+
+    <!-- Formation 2 -->
+    <div class="p-6 rounded-xl shadow-lg bg-indigo-100 hover:scale-105 transition-transform duration-500 min-h-[220px]
+">
+      <h4 class="text-xl font-bold text-indigo-600 mb-4">Certification Cisco</h4>
+      <ul class="space-y-2 text-gray-700 text-sm">
+        <li>✔ CCNA Routing & Switching</li>
+        <li>✔ Sécurité réseau</li>
+        <li>✔ VPN & Firewalls</li>
+      </ul>
+    </div>
+
+    <!-- Formation 3 -->
+    <div class="p-6 rounded-xl shadow-lg bg-blue-100 hover:scale-105 transition-transform duration-500 min-h-[220px]
+">
+      <h4 class="text-xl font-bold text-blue-600 mb-4">Formation Web</h4>
+      <ul class="space-y-2 text-gray-700 text-sm">
+        <li>✔ HTML / CSS / JS</li>
+        <li>✔ PHP & SQL</li>
+        <li>✔ Tailwind / React</li>
+      </ul>
+    </div>
+
+    <!-- Formation 4 -->
+    <div class="p-6 rounded-xl shadow-lg bg-pink-200 hover:scale-105 transition-transform duration-500 min-h-[220px]
+">
+      <h4 class="text-xl font-bold text-pink-700 mb-4">Cybersécurité</h4>
+      <ul class="space-y-2 text-gray-700 text-sm">
+        <li>✔ Audit sécurité</li>
+        <li>✔ Gestion des risques</li>
+        <li>✔ Normes ISO</li>
+      </ul>
+    </div>
+
+    <!-- Formation 5 -->
+    <div class="p-6 rounded-xl shadow-lg bg-indigo-200 hover:scale-105 transition-transform duration-500 min-h-[220px]
+">
+      <h4 class="text-xl font-bold text-indigo-700 mb-4">Cloud & Virtualisation</h4>
+      <ul class="space-y-2 text-gray-700 text-sm">
+        <li>✔ AWS / Azure</li>
+        <li>✔ Virtualisation VMware</li>
+        <li>✔ DevOps & CI/CD</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+ <!---- Experiences --->
+<section id="experiences" class="px-10 py-20 ">
+  <h3 class="text-4xl font-bold mb-16 text-center bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 bg-clip-text text-white">
+    💼 Expériences Professionnelles
+  </h3>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <!-- Experience 1 -->
+    <div class="group relative bg-gradient-to-br from-pink-600 to-pink-700 rounded-2xl p-8 text-white shadow-2xl hover:shadow-pink-500/50 transition-all duration-300 overflow-hidden">
+      <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity"></div>
+      <div class="relative z-10">
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-4xl">🌐</span>
+          <span class="bg-pink-500 px-3 py-1 rounded-full text-xs font-semibold">2025</span>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Stagiaire à TGI</h4>
+        <p class="text-pink-100 mb-4 leading-relaxed">Création de Site Web, Création de Flyers, Câblage.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs bg-pink-500 bg-opacity-50 px-2 py-1 rounded">Web Design</span>
+          <span class="text-xs bg-pink-500 bg-opacity-50 px-2 py-1 rounded">Infrastructure</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience 2 -->
+    <div class="group relative bg-gradient-to-br from-indigo-600 to-indigo-700 rounded-2xl p-8 text-white shadow-2xl hover:shadow-indigo-500/50 transition-all duration-300 overflow-hidden">
+      <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity"></div>
+      <div class="relative z-10">
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-4xl">🖥️</span>
+          <span class="bg-indigo-500 px-3 py-1 rounded-full text-xs font-semibold">Actuel</span>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Administrateur Systèmes</h4>
+        <p class="text-indigo-100 mb-4 font-semibold">Sonatel</p>
+        <p class="text-indigo-100 mb-4 leading-relaxed">Gestion des serveurs, supervision et automatisation des tâches.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs bg-indigo-500 bg-opacity-50 px-2 py-1 rounded">Serveurs</span>
+          <span class="text-xs bg-indigo-500 bg-opacity-50 px-2 py-1 rounded">Automatisation</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience 3 -->
+    <div class="group relative bg-gradient-to-br from-purple-600 to-purple-700 rounded-2xl p-8 text-white shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 overflow-hidden">
+      <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity"></div>
+      <div class="relative z-10">
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-4xl">🔗</span>
+          <span class="bg-purple-500 px-3 py-1 rounded-full text-xs font-semibold">Précédente</span>
+        </div>
+        <h4 class="text-xl font-bold mb-3">Ingénieur Réseaux</h4>
+        <p class="text-purple-100 mb-4 font-semibold">SESAM Informatics</p>
+        <p class="text-purple-100 mb-4 leading-relaxed">Déploiement d'infrastructures multi-sites et sécurisation des flux.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs bg-purple-500 bg-opacity-50 px-2 py-1 rounded">Réseaux</span>
+          <span class="text-xs bg-purple-500 bg-opacity-50 px-2 py-1 rounded">Sécurité</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Compétences -->
+<section id="skills" class="py-16 px-6"> 
+  <h3 class="text-3xl font-bold mb-12 text-center text-white">🚀 Compétences</h3> 
+  <div class="flex flex-wrap justify-center gap-4">
+
+<!-- Compétence 1 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" class="w-8 mb-2">
+      <p class="text-xs">HTML5</p>
+    </div>
+<!-- Compétence 2 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" class="w-8 mb-2">
+      <p class="text-xs">JavaScript</p>
+    </div>
+<!-- Compétence 3 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="w-8 mb-2">
+      <p class="text-xs">Python</p>
+    </div>
+<!-- Compétence 4 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/528/528260.png" class="w-8 mb-2">
+      <p class="text-xs">MySQL</p>
+    </div>
+<!-- Compétence 5 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" class="w-8 mb-2">
+      <p class="text-xs">CSS</p>
+    </div>
+<!-- Compétence 6 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" class="w-8 mb-2">
+      <p class="text-xs">Node.js</p>
+    </div>
+<!-- Compétence 7 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" class="w-8 mb-2">
+      <p class="text-xs">Java</p>
+    </div>
+<!-- Compétence 8 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/2621/2621040.png" class="w-8 mb-2">
+      <p class="text-xs">Algorithme</p>
+    </div>
+<!-- Compétence 9 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919830.png" class="w-8 mb-2">
+      <p class="text-xs">PHP</p>
+    </div>
+<!-- Compétence 10 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" class="w-8 mb-2">
+      <p class="text-xs">Bash</p>
+    </div>
+<!-- Compétence 11 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" class="w-8 mb-2">
+      <p class="text-xs">Tailwind CSS</p>
+    </div>
+<!-- Compétence 12 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" class="w-8 mb-2">
+      <p class="text-xs">TypeScript</p>
+    </div>
+<!-- Compétence 13 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Cisco_logo.svg" class="w-12 mb-2" alt="Cisco Logo">
+      <p class="text-xs">Cisco</p>
+    </div>
+<!-- Compétence 14 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="Photo/téléchargement.png" class="w-12 mb-2" alt="NordVPN Logo">
+      <p class="text-xs">NordVPN</p>
+    </div>
+<!-- Compétence 15 -->
+    <div class="flex flex-col items-center bg-pink-600 text-white p-6 rounded-xl w-32">
+      <img src="Photo/téléchargement (1)e.png" class="w-10 mb-2">
+      <p class="text-xs">Sécurité Réseau</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Projets -->
+<section id="projects" class="px-10 py-20">
+  <h3 class="text-3xl font-bold mb-10 text-center text-white">🚀 Projets</h3>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<!-- Projet 1 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet Java</h4>
+        <p class="text-white mb-4 text-semibold">Système de Gestion Bancaire.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+<!-- Projet 2 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet HTML/CSS 2025</h4>
+        <p class="text-white mb-4 text-semibold">Gestion des Bâtiments.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+<!-- Projet 3 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="Front-End Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet Dev Web Front-End 2026</h4>
+        <p class="text-white mb-4 text-semibold">Réalisation d'un Portfolio Professionnel.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+<!-- Projet 4 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/2721/2721292.png" alt="Algo Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet Algo 2 / Langage C</h4>
+        <p class="text-white mb-4 text-bsemiold">Création de 7 Programmes.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+<!-- Projet 5 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919830.png" alt="PHP Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet PHP</h4>
+        <p class="text-white mb-4 text-semibold">Gestion des Étudiants.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+<!-- Projet 6 -->
+    <div class="shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript Logo" class="w-full h-32 object-contain bg-indigo-50">
+      <div class="p-6">
+        <h4 class="font-bold text-lg text-white mb-2">Projet JavaScript</h4>
+        <p class="text-white mb-4 text-semibold">Création d'une Application Web.</p>
+        <a href="#" class="inline-block px-4 py-2 bg-pink-600 text-white rounded hover:bg-indigo-600">Voir sur GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+<section id="contact" class="max-w-4xl mx-auto py-16 px-6">
+  <!-- Bouton principal -->
+  <div class="text-center mb-6">
+    <button class="px-6 py-2 bg-pink-500 text-white font-bold rounded-lg hover:bg-pink-600 transition">
+      📩 Prenez Contact
+    </button>
+  </div>
+  <!-- Slogan -->
+  <h3 class="text-3xl font-bold mb-10 text-center text-pink-600">
+    Construisons <span class="text-pink-600">Quelque Chose de Grand</span>
+  </h3>
+
+  <!-- Conteneur principal avec deux colonnes -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+    
+    <!-- Colonne gauche - Formulaire -->
+    <div class="bg-white p-8 rounded-lg shadow-lg">
+      <h4 class="text-2xl font-bold mb-6 text-pink-600">Envoyez-moi un Message</h4>
+      <form action="#" method="POST" class="space-y-4">
+        <!-- Champ Nom -->
+        <div>
+          <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Votre Nom</label>
+          <input type="text" id="name"name="name" required
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 transition"placeholder="Fatou Fall">
+        </div>
+        <!-- Champ Email -->
+        <div>
+          <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Votre Email</label>
+          <input type="email" id="email" name="email" required
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 transition"placeholder="fatou@exemple.com">
+        </div>
+        <!-- Champ Sujet -->
+        <div>
+          <label for="subject" class="block text-sm font-semibold text-gray-700 mb-2">Sujet</label>
+          <input type="text" id="subject" name="subject" required
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 transition"placeholder="Sujet de votre message">
+        </div>
+        <!-- Champ Message -->
+        <div>
+          <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">Message</label>
+          <textarea id="message" name="message" required rows="5"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500 transition resize-none"placeholder="Écrivez votre message..."
+          ></textarea>
+        </div>
+        <!-- Bouton Envoyer -->
+        <button 
+        type="submit"class="w-full px-6 py-3 bg-pink-500 text-white font-bold rounded-lg hover:bg-pink-600 transition transform hover:scale-105">  ✉️ Envoyer le Message
+        </button>
+      </form>
+    </div>
+
+    <!-- Colonne droite - Infos de contact -->
+    <div>
+      <!-- Téléphone et Email -->
+      <div class="space-y-4 mb-8">
+        <div class="flex items-center bg-indigo-100 p-4 rounded-lg shadow">
+          <span class="text-pink-600 text-2xl mr-3">📞</span>
+          <p class="text-lg text-indigo-700">+221 762 616 813</p>
+        </div>
+        <div class="flex items-center bg-pink-100 p-4 rounded-lg shadow">
+          <span class="text-indigo-600 text-2xl mr-3">✉️</span>
+          <p class="text-lg text-pink-700">Falla6499@gmail.com</p>
+        </div>
+      </div>
+      <!-- Réseaux sociaux -->
+      <h4 class="text-xl font-semibold mb-4 text-pink-700">Connectez-vous avec moi</h4>
+      <div class="flex flex-col gap-3">
+        <a href="https://wa.me/221762616813" target="_blank"
+           class="px-6 py-3 bg-pink-500 text-white rounded-lg hover:bg-pink-600 transition text-center font-semibold">
+          📱 WhatsApp
+        </a>
+        <a href="https://facebook.com/tonprofil" target="_blank"
+           class="px-6 py-3 bg-indigo-500 text-white rounded-lg hover:bg-indigo-600 transition text-center font-semibold">
+          f Facebook
+        </a>
+        <a href="https://instagram.com/tonprofil" target="_blank"
+           class="px-6 py-3 bg-gradient-to-r from-pink-500 to-indigo-500 text-white rounded-lg hover:scale-105 transition text-center font-semibold">
+          📸 Instagram
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Footer -->
+  <footer class="py-10 bg-gradient-to-r from-indigo-900 to-pink-700">
+  <div class="flex flex-col items-center space-y-6">
+
+    <!-- Réseaux sociaux -->
+    <div class="flex space-x-6 mt-6">
+      <a href="https://linkedin.com/in/awa-fall" target="_blank" aria-label="LinkedIn" 
+         class="text-white hover:text-pink-500 transition">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1 4.98 2.1 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.1c.5-.9 1.7-2.2 3.6-2.2 3.9 0 4.6 2.6 4.6 6V24h-4v-7.9c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.1V24h-4V8z"/>
+        </svg>
+      </a>
+      <a href="https://github.com/awa-fall" target="_blank" aria-label="GitHub" 
+         class="text-white hover:text-indigo-500 transition">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.25 1.86 1.25 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.62-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.24-3.25-.12-.3-.54-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.85 1.24 1.93 1.24 3.25 0 4.63-2.8 5.66-5.48 5.96.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12Z"/>
+        </svg>
+      </a>
+    </div>
+    <!-- Copyright -->
+    <p class="text-sm text-white mt-6 font-bold">&copy; 2026 Awa Fall - Tous droits réservés</p>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const sidebar = document.getElementById("sidebar");
+menuBtn.addEventListener("click", () => {
+  sidebar.classList.toggle("-translate-x-full");
+});
+</script>
+
+</body>
+</html>
